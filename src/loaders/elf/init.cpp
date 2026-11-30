@@ -68,6 +68,7 @@ void ELFLoader::init_phdrs() {
     // case PT_INTERP:
     case PT_NOTE:
     case PT_PHDR:
+    case PT_GNU_STACK:
       break;
     default:
       throw std::runtime_error("Invalid program header type");
